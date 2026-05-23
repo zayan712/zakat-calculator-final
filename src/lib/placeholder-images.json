@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-zakat-items",
+      "description": "Zakat items like rice and wheat with prayer beads.",
+      "imageUrl": "https://storage.googleapis.com/res-mvp/project-images/288ae38b0aa95d3bc609cdfc19782972.jpeg",
+      "imageHint": "zakat charity"
+    }
+  ]
+}
