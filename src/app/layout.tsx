@@ -7,7 +7,10 @@ import { Footer } from '@/components/layout/Footer';
 
 export const metadata: Metadata = {
   title: 'Zakat Calculator',
-  description: 'Automated Zakat calculation and educational resources.',
+  description: 'Automated Zakat calculation and guidelines.',
+  other: {
+    'google-site-verification': '-6FdCvo9qvm0so9GJlf47jSiDbJWSxvF-z6HarGnvfo',
+  },
 };
 
 export default function RootLayout({
